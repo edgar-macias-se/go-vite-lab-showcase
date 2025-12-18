@@ -1,0 +1,99 @@
+.lab-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.lab-logo {
+  height: 40px;
+  /* Ajusta la altura de tu logo según sea necesario */
+}
+
+.lab-container {
+  max-width: 960px;
+  margin: 40px auto;
+  padding: 24px;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  background-color: rgba(13, 0, 23, 0.8);
+  backdrop-filter: blur(10px);
+}
+
+.lab-content {
+  min-height: 60vh;
+  /* Asegura que el footer no se suba en páginas con poco contenido */
+}
+
+.lab-nav {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.lab-nav a {
+  color: var(--color-text-light);
+  text-decoration: none;
+  font-weight: 700;
+  transition: color 0.2s ease;
+}
+
+.lab-nav a:hover,
+.lab-nav a.active {
+  color: var(--color-purple-primary);
+}
+
+a {
+  color: var(--color-neon-orange);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.lab-footer {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid var(--color-border);
+  text-align: center;
+  font-size: 0.8em;
+  color: var(--color-text-light);
+  opacity: 0.6;
+}
+
+.lab-footer p {
+  margin: 8px 0;
+}
+
+/* ... (estilos existentes) ... */
+
+.lang-switcher {
+  display: flex;
+  gap: 8px;
+}
+
+.lang-switcher button {
+  background-color: var(--color-card-bg);
+  color: var(--color-text-light);
+  border: 1px solid var(--color-border);
+  padding: 5px 10px;
+  font-size: 0.9em;
+  cursor: pointer;
+}
+
+.lang-switcher button:hover {
+  background-color: var(--color-border);
+  transform: none;
+}
+
+.lang-switcher button:disabled {
+  background-color: var(--color-purple-primary);
+  color: var(--color-text-light);
+  cursor: not-allowed;
+}

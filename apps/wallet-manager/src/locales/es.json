@@ -1,0 +1,11 @@
+{
+    "walletTitle": "Gestor de Billetera",
+    "balanceLabel": "Saldo Disponible",
+    "normalUser": "Cliente Normal",
+    "normalDesc": "Compra una tarjeta de regalo de $10 legalmente.",
+    "btnBuy": "Comprar Tarjeta",
+    "hackerZone": "El Gran Golpe (Race Condition)",
+    "hackerDesc": "Envía 15 peticiones simultáneas antes de que la BD actualice.",
+    "btnHeist": "INICIAR TURBO ATAQUE",
+    "btnReset": "Reiniciar Sistema"
+}

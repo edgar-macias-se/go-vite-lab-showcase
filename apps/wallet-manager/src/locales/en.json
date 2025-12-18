@@ -1,0 +1,11 @@
+{
+    "walletTitle": "e-Wallet Manager",
+    "balanceLabel": "Current Available Balance",
+    "normalUser": "Regular Customer",
+    "normalDesc": "Purchase a single $10 gift card legally.",
+    "btnBuy": "Buy Gift Card",
+    "hackerZone": "The Heist (Race Condition)",
+    "hackerDesc": "Send 15 requests simultaneously before the DB updates.",
+    "btnHeist": "LAUNCH TURBO ATTACK",
+    "btnReset": "Reset System"
+}
